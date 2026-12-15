@@ -4,7 +4,7 @@
 
 > **3.5.0** · **非官方插件**。本说明依据本次发布包实现整理，世界规则、接口和密钥以平台为准。
 >
-> [鱼的世界官网](<https://yuyuworld.app>) · [插件页](<https://yuyuworld.app/plugins>)
+> [鱼的世界官网](<https://yuyuworld.com>) · [插件页](<https://yuyuworld.com/plugins>)
 >
 > **调参权限：** 插件级 `tuneMode` 默认 `safe`。它限制部分Agent工具写入，但本版新增的 `anchorSession` 在safe下仍可修改；不能把safe理解为禁止改变所有投递归属。
 >
